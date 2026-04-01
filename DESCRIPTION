@@ -1,7 +1,7 @@
 Package: ecoXCorr
 Type: Package
 Title: Lagged Cross-Correlation Analysis of Environmental Time Series
-Version: 0.1.9
+Version: 0.2.1
 Authors@R: c(
     person(given = "Nicolas", 
            family = "Moiroux", 
@@ -32,7 +32,7 @@ BugReports: https://github.com/Nmoiroux/ecoXCorr/issues
 Suggests: testthat (>= 3.0.0), readr
 Config/testthat/edition: 3
 NeedsCompilation: no
-Packaged: 2026-03-19 15:20:19 UTC; nm
+Packaged: 2026-04-01 11:48:54 UTC; nm
 Author: Nicolas Moiroux [aut, cre] (ORCID:
     <https://orcid.org/0000-0001-6755-6167>),
   Colombine Bartholomée [aut] (ORCID:
@@ -40,4 +40,4 @@ Author: Nicolas Moiroux [aut, cre] (ORCID:
   Paul Taconet [aut] (ORCID: <https://orcid.org/0000-0001-7429-7204>)
 Maintainer: Nicolas Moiroux <nicolas.moiroux@ird.fr>
 Repository: CRAN
-Date/Publication: 2026-03-24 08:40:14 UTC
+Date/Publication: 2026-04-01 12:10:02 UTC

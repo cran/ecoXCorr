@@ -13,7 +13,7 @@ ecoXCorr(
   agg_fun = "mean",
   interval = 1,
   max_lag,
-  shift = 0,
+  shift = -1,
   response,
   covariates = character(0),
   random = character(0),
@@ -24,7 +24,7 @@ ecoXCorr(
 )
 }
 \arguments{
-\item{meteo_data}{Data frame containing meteorological time series.}
+\item{meteo_data}{Data frame containing a **unique** time series (i.e. from one station of site, no date duplication) of meteorological variables.}
 
 \item{response_data}{Data frame containing the response variable and
 sampling dates.}
