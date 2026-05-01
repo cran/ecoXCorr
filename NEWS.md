@@ -1,3 +1,13 @@
+# ecoXCorr 0.2.2
+
+## Bug fixes
+- Correct default value for arg `shift` in `ecoXCorr()` function (from -1 to 1)
+
+## Improvements
+- Correct R code output of the shiny app.
+
+
+
 # ecoXCorr 0.2.1
 
 - Add a warning when providing `ecoXCorr()` function with multiple time series (i.e. when duplicated dates are found in `meteo_data`)
